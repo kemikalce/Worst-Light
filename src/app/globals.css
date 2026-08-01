@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #F0EDE4;
+  background-image:
+    repeating-linear-gradient(0deg, rgba(23,24,26,0.015) 0px, rgba(23,24,26,0.015) 1px, transparent 1px, transparent 3px);
+  color: #17181A;
+}
+
+.redact-bar {
+  display: inline-block;
+  background: #0B0B0C;
+  color: transparent;
+  border-radius: 2px;
+  user-select: none;
+}
+
+.case-divider {
+  height: 3px;
+  background-image: repeating-linear-gradient(90deg, #17181A 0 14px, transparent 14px 20px);
+  opacity: 0.55;
+}
+
+.stamp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid currentColor;
+  border-radius: 999px;
+  transform: rotate(-6deg);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 0 0 3px rgba(0,0,0,0.02) inset;
+}
+
+.file-tab {
+  clip-path: polygon(0 0, 92% 0, 100% 100%, 0% 100%);
+}
